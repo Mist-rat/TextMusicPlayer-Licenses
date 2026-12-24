@@ -1,5 +1,13 @@
 == TextMusic Player • Лицензии / Third-party notices ==
 
+== Homebrew Fixed 6x12 (homebrew.ttf) ==
+Misc Fixed 6x12, converted from BDF to TrueType outlines.
+Source: https://github.com/olikraus/u8g2/blob/master/tools/font/bdf/6x12.bdf
+Public domain terminal emulator font.  Share and enjoy.
+
+
+== FFmpeg / FFmpegKit ==
+
 Плеер использует FFmpeg и FFmpegKit под GNU LGPL v3. Исходники библиотек, изменения и инструкции по замене: см. архивы TextMusicPlayer-Sources и TextMusicPlayer-Relink. Тексты лицензий ниже приведены на языке оригинала.
 
 This product uses FFmpeg (LGPL v3 or later) and FFmpegKit Audio 6.0.LTS (LGPL v3). Their use is covered by the GNU Lesser General Public License. See the accompanying TextMusicPlayer-Sources and TextMusicPlayer-Relink packages. Modifying the LGPL portions and reverse engineering for debugging such modifications are not restricted by this notice. The licenses below apply to the identified components, not uniformly to the application.
@@ -28,7 +36,7 @@ Modified source and build instructions / Исходники и инструкц�
 == Fonts • SIL Open Font License 1.1 ==
 
 Roboto Mono 3.001 • Copyright 2015 The Roboto Mono Project Authors.
-Font Awesome 5 Brands Regular 5.15.4 and Font Awesome 6 Free Solid 6.5.2 • Copyright (c) Font Awesome / Fonticons, Inc. https://fontawesome.com/license/free
+Font Awesome 5 Brands Regular 5.15.4 and Font Awesome 6 Free Solid and Regular 6.5.2 • Copyright (c) Font Awesome / Fonticons, Inc. https://fontawesome.com/license/free
 Brand marks belong to their respective owners. The font files are licensed under SIL OFL 1.1.
 
 Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)
