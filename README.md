@@ -4,7 +4,7 @@
 
 [Privacy Policy](https://mist-rat.github.io/TextMusicPlayer-Licenses/en/privacy/) · [Terms of Use](https://mist-rat.github.io/TextMusicPlayer-Licenses/en/terms/)
 
-[Материалы версии 2.17 / Download v2.17](https://github.com/Mist-rat/TextMusicPlayer-Licenses/releases/tag/v2.17) · [Все версии / All releases](https://github.com/Mist-rat/TextMusicPlayer-Licenses/releases) · [Лицензии / Notices](THIRD_PARTY_NOTICES.txt)
+[Материалы версии 2.18 / Download v2.18](https://github.com/Mist-rat/TextMusicPlayer-Licenses/releases/tag/v2.18) · [Все версии / All releases](https://github.com/Mist-rat/TextMusicPlayer-Licenses/releases) · [Лицензии / Notices](THIRD_PARTY_NOTICES.txt)
 
 ## Русский
 
